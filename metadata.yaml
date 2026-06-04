@@ -22,9 +22,9 @@ spec:
   info:
     title: terraform-google-dataproc
     source:
-      repo: sso://ospo-internal/releasing/terraform-google-dataproc/terraform-google-dataproc
+      repo: https://github.com/GoogleCloudPlatform/terraform-google-dataproc.git
       sourceType: git
-    version: 0.0.7
+    version: 0.0.1
     actuationTool:
       flavor: Terraform
       version: ">= 1.3"
