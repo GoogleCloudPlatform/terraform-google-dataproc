@@ -8,6 +8,14 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.1.0](https://github.com/GoogleCloudPlatform/terraform-google-dataproc/compare/v0.0.3...v0.1.0) (2026-12-10)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to &lt; 9 ([d75d71a](https://github.com/GoogleCloudPlatform/terraform-google-dataproc/commit/d75d71a7913d26e13fd4ee99f6d86afe433ab0e0))
+* **deps:** Update Terraform Google Provider to &lt; 9 ([b59eb04](https://github.com/GoogleCloudPlatform/terraform-google-dataproc/commit/b59eb04ab4a1fd44a14db896f8107acfc4ec8051))
+
 ## [0.1.0](https://github.com/terraform-google-modules/terraform-google-dataproc/releases/tag/v0.1.0) - 20XX-YY-ZZ
 
 ### Features
